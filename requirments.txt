@@ -1,0 +1,9 @@
+langchain == 1.2.10
+langchain-chroma == 1.1.0
+langchain-classic == 1.0.1
+langchain-community  == 0.4.1
+langchain-core  == 1.2.14
+langchain-huggingface == 1.2.0
+langchain-ollama == 1.0.1
+langchain-openai == 1.1.10
+langchain-text-splitters == 1.1.1
