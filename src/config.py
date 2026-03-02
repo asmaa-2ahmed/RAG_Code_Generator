@@ -46,10 +46,7 @@ CONFIDENCE_THRESHOLD: float = 1.2
 
 # ── Dataset Settings ───────────────────────────────────────────────────────
 
-HUMANEVAL_PARQUET_URL: str = (
-    "hf://datasets/openai/openai_humaneval/"
-    "openai_humaneval/test-00000-of-00001.parquet"
-)
+HUMANEVAL_PARQUET_URL: str = "hf://datasets/openai/openai_humaneval/openai_humaneval/test-00000-of-00001.parquet"
 
 # ── Conversation  ───────────────────────────────────────────────────────
 DEFAULT_SESSION_ID: str = "default_session"

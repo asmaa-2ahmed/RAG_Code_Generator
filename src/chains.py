@@ -8,7 +8,7 @@ from model_loader import code_llm, explain_llm, self_learning_llm
 
 _str_parser = StrOutputParser()
 
-# Intent must always be a single clean word
+
 _intent_parser = StrOutputParser() | RunnableLambda(
     lambda text: text.strip().lower().split()[0] if text.strip() else "idk"
 )
